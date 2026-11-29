@@ -1,5 +1,9 @@
 # Short films (made in code)
 
+> **Owner preference (29 Nov 2026): no more Transit Map ("drawing lines/maps") films.** Use clean data-chart
+> films instead (e.g. `btc-ytd/`, `gov-spend/`: animated bars/lines, real numbers, soft music or voice).
+> The transit-map folders below are kept only as an archive.
+
 Each film is a web page that draws one frame per call (`window.render(t)`), rendered to MP4,
 then voiced and scored. Built following the **Transit Map** style of
 [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (MIT; our films are our own, no credit needed),
