@@ -1,0 +1,158 @@
+id,status,post_at,platforms,text,media_url,result,sources,image_title,slides,x_text,video_file,image_file
+2026-11-30-weekahead,draft,2026-11-30 07:30,"facebook, instagram","📅 Your money: what's coming up this week.
+
+1️⃣ Tuesday 1 Dec: Stats SA releases economic growth (GDP) for July to September. The economy shrank 0.2% in the previous quarter.
+2️⃣ Wednesday 2 Dec: new petrol and diesel prices take effect. A big petrol cut is expected; the official figures come from the energy department.
+3️⃣ Thursday 3 Dec: Stats SA's residential property price index, a read on house prices.
+4️⃣ SASSA December grants start on Wednesday. Dates are in our pinned post.
+
+💱 Rand and markets: see this morning's market card.
+
+What's your biggest money question for December? 👇
+
+#MzansiMoneyMatters #WeekAhead",,,"GDP Q3 release Tue 1 Dec and RPPI Thu 3 Dec: Stats SA website 'Publication Schedule' sidebar (seen 27 Nov 2026: '01 Dec, Gross Domestic Product (GDP)', '03 Dec, Residential Property Price Ind...'). Q2 2026 GDP -0.2%: Stats SA 'GDP declines by 0,2% in Q2: 2026' (statssa.gov.za/?p=19893) + SAnews. Fuel prices effective Wed 2 Dec: Treasury levy relief schedule (from 2 Dec) via BusinessTech + IOL; expected cut: BusinessTech 27 Nov (CEF data). SASSA: pinned post 26 Nov. CHECK: if DMPR has announced official prices by Monday, replace line 2 with the official figure.",Week ahead | 30 Nov – 6 Dec,This week | Your money: what's coming up || Tue 1 Dec | Economic growth (GDP) for July–September. Last quarter: −0.2% || Wed 2 Dec | New petrol and diesel prices. A big petrol cut is expected || Thu 3 Dec | Stats SA house price index || This week | SASSA December grants begin. Dates in our pinned post,"📅 Your money this week:
+Tue 1 Dec: GDP for Jul–Sep (last quarter: -0.2%)
+Wed 2 Dec: new fuel prices, big petrol cut expected
+Thu 3 Dec: house price index
+SASSA grants from Wed
+#MzansiMoneyMatters #WeekAhead",,
+2026-12-01-gdp-explainer,draft,2026-12-01 07:30,"facebook, instagram","📊 Today Stats SA tells us if the economy grew between July and September. Here's why it matters to you.
+
+🔹 GDP (gross domestic product) is the value of everything the economy produces. When it grows, businesses tend to hire and pay more tax. When it shrinks, jobs and wages come under pressure.
+
+🔹 Last time, the economy shrank by 0.2% (April–June), after growing 0.4% in January–March. Mining, manufacturing and trade pulled it down.
+
+🔹 If today's number is also negative, that's two quarters in a row. Economists often call that a ""technical recession"".
+
+🔹 Economists surveyed by the BER still expect growth of about 1.2% for 2026 as a whole. That's a forecast, not a result.
+
+We'll post the result and what it means for your pocket.
+
+Do you feel the economy growing where you live? 👇
+
+#MzansiMoneyMatters #GDP #Economy",,,"Q2 2026 GDP -0.2% q/q and Q1 revised to +0.4% (from 0.5%): Stats SA 8 Sep 2026 (statssa.gov.za/?p=19893, P0441 Q2 2026 press release) + SAnews 'GDP records 0.2% contraction in second quarter' + EWN 8 Sep. Drags (mining -3.0%, trade -1.9%; manufacturing): Stats SA release + Engineering News 8 Sep. Release Tue 1 Dec: Stats SA publication schedule. 'Technical recession' = two consecutive quarterly declines (common definition; e.g. Stats SA/SAnews usage). BER survey 1.2% for 2026: Business Day (Nov 2026 BER survey). CHECK: release time (usually 11:30); BER figure wording on businessday.co.za; post before release.",GDP today | Did the economy grow?,,"📊 Stats SA releases GDP for July–Sep today.
+Last quarter the economy shrank 0.2%.
+Two negative quarters in a row is often called a ""technical recession"".
+BER survey: ~1.2% growth expected for 2026 (forecast).
+#MzansiMoneyMatters #GDP",,
+2026-12-02-fuel-official,draft,2026-12-02 06:00,"facebook, instagram","⛽ New fuel prices from today, Wednesday 2 December (official):
+
+🔹 Petrol 93 and 95: down [FILL] a litre
+🔹 Diesel: [FILL] a litre
+🔹 Illuminating paraffin: [FILL] a litre
+
+Inland, 95 petrol now costs about R[FILL] a litre.
+
+Why? Lower oil prices did most of the work. A weaker rand clawed some back, and the fuel levy relief shrank today: petrol relief drops from R1.50 to R1.00 a litre and diesel relief from R3.00 to R1.50. That's why diesel falls by less.
+
+What it means for you: filling a 45-litre tank of petrol costs about R[FILL] less than in November.
+
+The smaller levy relief runs until 5 January.
+
+Will this change your festive travel plans? 👇
+
+#MzansiMoneyMatters #FuelPrice #Petrol",,,"FILL-IN TEMPLATE: do not approve until every [FILL] is replaced from the DMPR statement on gov.za ('Minister ... announces adjustment of fuel prices effective from 2 December 2026'). Second source: SAnews or BusinessTech official-price article. Levy relief R1.50->R1.00 petrol, R3.00->R1.50 diesel, until 5 Jan: Treasury MTBPS via BusinessTech + IOL 23 Nov. 45-litre example = 45 x petrol cut. CHECK: if the announcement gives a different effective date, fix the first line and post_at.",Fuel prices | From 2 December,,"⛽ New fuel prices from today (official):
+Petrol: down R[FILL]/litre
+Diesel: R[FILL]/litre
+Lower oil prices did most of the work; levy relief shrank today.
+#MzansiMoneyMatters #FuelPrice",,
+2026-12-02-film-fuel-line,draft,2026-12-02 18:30,"facebook, instagram","🚇 How your December petrol price is made, in under a minute.
+
+Oil fell. The rand weakened. And the fuel levy relief shrank today. Follow the lines to your pump price.
+
+[UPDATE with the official figure once announced] The examples are simplified; prices differ inland and at the coast.
+
+Education, not financial advice.
+
+#MzansiMoneyMatters #FuelPrice",,,"Film facts: films/fuel-dec/FACTS.md (two sources per figure). Sound checked (max -1.3 dB, -14 LUFS). CHECK: film shows the EXPECTED cut (R3.20-R3.40, labelled forecast); re-render with the official DMPR figure before approving (FACTS.md has the steps). Replace the caption's [UPDATE] line.",,,,media/2026-12-02-fuel-dec-line.mp4,
+2026-12-03-january-plan,draft,2026-12-03 12:30,"facebook, instagram","🗓️ January is the longest month. Five ways to plan for it now, in December:
+
+1️⃣ Write down January's must-pays first: rent or bond, school fees and uniforms, transport, debit orders. Do this before you spend on the festive season.
+
+2️⃣ Check your pay date. Some employers pay earlier in December, which makes the gap to the January payday longer.
+
+3️⃣ Set aside the school money in a separate account or envelope, so it isn't ""borrowed"" for gifts.
+
+4️⃣ Pick a festive spending limit and stick to cash or debit where you can. Credit used in December is paid back from January's salary, with interest.
+
+5️⃣ Leave a buffer for the unexpected: a car repair, a funeral contribution, a family emergency.
+
+General information, not financial advice.
+
+What's on your January list? 👇
+
+#MzansiMoneyMatters #Budget #January",,,General budgeting tips (no figures). 'January is the longest month' is a common SA phrase. Point 2 (earlier December pay dates) is general and phrased as 'some employers'. CHECK: none beyond tone; no specific product advice.,January is the longest month | 5 ways to plan now,"Plan for January | January is the longest month: five things to do in December || 1 | Write down January's must-pays first: rent or bond, school costs, transport, debit orders || 2 | Check your pay date. An earlier December payday means a longer wait to January || 3 | Set the school money aside in a separate account or envelope || 4 | Pick a festive limit. Credit used now is paid back from January's salary, with interest || 5 | Keep a buffer for emergencies || General information | Not financial advice","🗓️ January is the longest month. Plan for it now:
+1. List January's must-pays first
+2. Check your pay date (early December pay = longer gap)
+3. Ring-fence school money
+4. Set a festive limit
+5. Keep a buffer
+#MzansiMoneyMatters #Budget",,
+2026-12-04-holiday-pay,draft,2026-12-04 12:30,"facebook, instagram","📆 Working on a public holiday this December? Here's what the law says about your pay.
+
+The holidays: Day of Reconciliation (Wednesday 16 Dec), Christmas Day (Friday 25 Dec), Day of Goodwill (Saturday 26 Dec) and New Year's Day (Friday 1 Jan).
+
+Under the Basic Conditions of Employment Act (section 18):
+🔹 If the holiday falls on a day you'd normally work and you don't work, you still get your normal pay for that day.
+🔹 If you agree to work on that day, you must get at least double your normal daily pay. (Or your normal pay plus what you earn for the work, if that's more.)
+🔹 If the holiday falls on a day you wouldn't normally work and you do work, you get your normal daily pay plus pay for the work you do.
+🔹 Your employer can't force you to work on a public holiday unless you agree. A written agreement can let you take another day off instead.
+
+Example: if you normally earn R400 a day, working on Christmas Day (a normal workday for you) means at least R800 for that day.
+
+Some workers have different rules, for example under a bargaining council agreement. Check your contract or call the Department of Employment and Labour.
+
+General information, not legal advice.
+
+Are you working over the holidays? 👇
+
+#MzansiMoneyMatters #PublicHoliday #WorkersRights",,,"BCEA s18 (Act 75 of 1997): acts.co.za 'BCOE97_18 Public holidays' + labourguide.co.za guide to s18. Not working on a public holiday that is an ordinary workday: normal wage; working on it: at least double the normal daily wage, or normal wage + amount earned for work, whichever is greater; holiday on a non-working day: normal daily wage plus amount earned for the work; consent required; agreement can exchange a public holiday for another day (s18(1)). Dates: Public Holidays Act (16 Dec, 25 Dec, 26 Dec, 1 Jan); weekdays checked: 16 Dec 2026 Wed, 25 Dec Fri, 26 Dec Sat, 1 Jan 2027 Fri. 26 Dec on a Saturday: no Monday holiday (only Sunday holidays move). R400 x 2 = R800. CHECK: exact s18 wording on labour.gov.za; the exclusion for employees working under 24 hours a month; any bargaining council exceptions; whether s18 was amended.",Holiday pay | What the law says,,"📆 Working on a public holiday this December?
+BCEA s18: if it's a normal workday for you, you must get at least double your normal daily pay.
+Not working? Normal pay for the day.
+You can't be forced to work it without agreeing.
+#MzansiMoneyMatters #PublicHoliday",,
+2026-12-05-store-card,draft,2026-12-05 10:00,"facebook, instagram","💳 Thinking of putting festive shopping on a store card? Here's what R5,000 can really cost.
+
+Store cards and credit cards are ""credit facilities"" under the National Credit Act. The highest interest they're allowed to charge is the repo rate plus 14%, which is 21.25% a year at today's repo rate of 7.25%.
+
+At that maximum rate, a R5,000 balance paid off in equal instalments costs:
+🔹 Over 12 months: about R466 a month, or about R594 in interest.
+🔹 Over 24 months: about R258 a month, or about R1,181 in interest.
+
+That's before monthly service fees and any credit life insurance, which add more.
+
+Three questions before you swipe:
+1️⃣ Is this a need, or a festive extra?
+2️⃣ Can I pay it off in one or two months?
+3️⃣ What's my interest rate? It's on your statement.
+
+General information, not financial advice.
+
+Do you use store cards over the festive season? 👇
+
+#MzansiMoneyMatters #Debt #StoreCards",,,"NCA max interest for credit facilities = repo + 14% a year: National Credit Act Regulations, reg 42 (Government Gazette 39379, GN 1080, 6 Nov 2015, gov.za) + acts.co.za reg 42 page; Cliffe Dekker Hofmeyr 2016 alert. Repo 7.25% (held 19 Nov 2026): SARB MPC statement + our 19 Nov post. 21.25% = 7.25 + 14. Arithmetic (standard amortisation, monthly rate 21.25%/12): 12 months R466.17/month, interest R594.03; 24 months R257.54/month, interest R1,181.02. CHECK: current reg 42 margins still +14% for credit facilities; fees (service fee cap) not quoted on purpose.","Store cards | What R5,000 really costs",,"💳 R5,000 on a store card at the legal maximum rate (repo + 14% = 21.25%):
+12 months: ~R466/month, ~R594 interest
+24 months: ~R258/month, ~R1,181 interest
+Before fees.
+#MzansiMoneyMatters #Debt",,
+2026-12-06-inflation-savings,draft,2026-12-06 09:00,"facebook, instagram","💸 Why money kept ""under the mattress"" shrinks, even when the amount stays the same.
+
+Inflation means prices rise over time, so each rand buys a little less.
+
+📌 Prices rose 5.2% in the year to October, Stats SA says.
+
+An illustration: if prices kept rising by 5.2% a year for ten years, R10,000 kept in cash would buy only about as much as R6,000 buys today.
+
+At the Reserve Bank's 3% target, it would still buy only about as much as R7,400 does today.
+
+That's why it helps to keep savings where they earn interest, ideally above inflation, and to check what your money earns. Options include a savings account, a fixed deposit or a tax-free savings account. Compare the interest and fees.
+
+General information, not financial advice.
+
+Where do you keep your savings? 👇
+
+#MzansiMoneyMatters #Inflation #Savings",,,"CPI 5.2% y/y Oct 2026: Stats SA CPI release 18 Nov 2026 + Business Day (our 18 Nov post). SARB target 3% (±1 point), adopted Nov 2025: Treasury/SARB joint statement 12 Nov 2025 + EWN. Arithmetic (illustration, labelled): 10,000 / 1.052^10 = 6,023; 10,000 / 1.03^10 = 7,441. CHECK: wording stays general (no product recommendation); 'ideally above inflation' is general.","Inflation vs savings | R10,000 in ten years",,"💸 Cash under the mattress shrinks.
+If prices rose 5.2% a year for 10 years, R10,000 would buy what ~R6,000 buys today.
+At the 3% target: ~R7,400.
+Check what your savings earn.
+#MzansiMoneyMatters #Inflation",,
