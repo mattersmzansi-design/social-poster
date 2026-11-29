@@ -7,6 +7,20 @@ how they hit South African households and the economy.**
 **Who it's for:** ordinary South African households and working people who want to
 understand what budgets, interest rates, fuel prices and new laws mean for their pocket.
 
+## Foundational thesis: build to retain, not to be recommended (owner, 29 Nov 2026)
+We build for the people who already follow us, so they come back and trust us. The algorithm is a bonus, not the goal.
+Every post must pass one test: **would a follower save it, share it with family, or come back for the next one?**
+- **Use case first.** Before making anything, write one line: who uses this, and for what. No use case, no post.
+  No videos for the sake of video (no explainer films, no "map" animations).
+- **Reliable rhythm.** Same formats at the same times: morning and evening market cards, Monday week-ahead,
+  Sunday read. People return for what they can count on.
+- **Close the loop.** If we say "we'll post the result", we post it. Follow up on stories we started
+  (GDP, fuel, rates) so followers don't need another page.
+- **Useful over viral.** Practical, saveable posts (dates, rand examples, checklists, your rights) beat hype
+  and hot takes. Never clickbait; the headline must match the post.
+- **Talk with followers.** Answer comments, turn common questions into posts, credit the question.
+- **Trust is the product.** Every number sourced, mistakes corrected openly, no advice to buy or sell.
+
 ## How MMM sounds
 - Plain language. Explain jargon the first time ("repo rate: the rate the Reserve Bank charges banks").
 - Always answer **"what does this mean for my household?"** with a rand example where possible.
