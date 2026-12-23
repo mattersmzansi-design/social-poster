@@ -1,0 +1,46 @@
+name: Correct a live post
+
+on:
+  workflow_dispatch:
+    inputs:
+      fb_post:
+        description: "Facebook post number (after the underscore)"
+        type: string
+        default: ""
+      fb_text_file:
+        description: "File with the corrected Facebook caption"
+        type: string
+        default: ""
+      ig_shortcode:
+        description: "Instagram post code (instagram.com/p/<code>/)"
+        type: string
+        default: ""
+      ig_comment_file:
+        description: "File with the Instagram correction comment"
+        type: string
+        default: ""
+
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Correct
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          FB_POST: ${{ inputs.fb_post }}
+          FB_FILE: ${{ inputs.fb_text_file }}
+          IG_CODE: ${{ inputs.ig_shortcode }}
+          IG_FILE: ${{ inputs.ig_comment_file }}
+        run: >-
+          python -m social_poster.correct
+          --fb-post "$FB_POST" --fb-text-file "$FB_FILE"
+          --ig-shortcode "$IG_CODE" --ig-comment-file "$IG_FILE"
