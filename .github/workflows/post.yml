@@ -18,6 +18,9 @@ on:
         type: string
         default: ""
 
+permissions:
+  contents: write  # to save queue/posts.csv after posting
+
 concurrency:
   group: post-queue
   cancel-in-progress: false
@@ -35,6 +38,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Post
         env:
+          # Posting from the repo's queue/posts.csv while the Google Sheet refuses access (since 22 Dec 2026).
+          # To go back to the sheet, delete the QUEUE_CSV line.
+          QUEUE_CSV: queue/posts.csv
           SHEET_ID: ${{ secrets.SHEET_ID }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
@@ -51,3 +57,13 @@ jobs:
           ${{ inputs.dry_run && '--dry-run' || '' }}
           ${{ inputs.post_now && format('--post-now "{0}"', inputs.post_now) || '' }}
           ${{ inputs.platforms && format('--platforms "{0}"', inputs.platforms) || '' }}
+      - name: Save queue
+        if: always() && !inputs.dry_run
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add queue/
+          if ! git diff --cached --quiet; then
+            git commit -m "queue: update after posting"
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          fi
