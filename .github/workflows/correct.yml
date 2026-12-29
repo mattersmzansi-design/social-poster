@@ -19,6 +19,14 @@ on:
         description: "File with the Instagram correction comment"
         type: string
         default: ""
+      fb_delete_post:
+        description: "Facebook post number to delete (after the underscore)"
+        type: string
+        default: ""
+      fb_delete_expect:
+        description: "Only delete if created_time starts with this (UTC), e.g. 2026-12-29T05:33"
+        type: string
+        default: ""
 
 jobs:
   correct:
@@ -40,7 +48,10 @@ jobs:
           FB_FILE: ${{ inputs.fb_text_file }}
           IG_CODE: ${{ inputs.ig_shortcode }}
           IG_FILE: ${{ inputs.ig_comment_file }}
+          FB_DEL: ${{ inputs.fb_delete_post }}
+          FB_DEL_EXPECT: ${{ inputs.fb_delete_expect }}
         run: >-
           python -m social_poster.correct
           --fb-post "$FB_POST" --fb-text-file "$FB_FILE"
           --ig-shortcode "$IG_CODE" --ig-comment-file "$IG_FILE"
+          --fb-delete-post "$FB_DEL" --fb-delete-expect "$FB_DEL_EXPECT"

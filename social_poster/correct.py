@@ -19,6 +19,8 @@ def main(argv=None) -> int:
     ap.add_argument("--fb-text-file")
     ap.add_argument("--ig-shortcode", help="the code in instagram.com/p/<code>/")
     ap.add_argument("--ig-comment-file")
+    ap.add_argument("--fb-delete-post", help="delete this Facebook post (number after the underscore)")
+    ap.add_argument("--fb-delete-expect", help="only delete if created_time starts with this, e.g. 2026-12-29T05:33")
     a = ap.parse_args(argv)
     ok = True
     if a.fb_post and a.fb_text_file:
@@ -43,7 +45,31 @@ def main(argv=None) -> int:
             except Exception as e:
                 print(f"instagram: FAILED to comment: {e}")
                 ok = False
+    if a.fb_delete_post:
+        ok = _delete_fb(a.fb_delete_post, a.fb_delete_expect or "") and ok
     return 0 if ok else 1
+
+
+def _delete_fb(number: str, expect: str) -> bool:
+    import os
+    import requests
+
+    post_id = f"{_cfg('META_PAGE_ID')}_{number}"
+    info = _get(post_id, fields="created_time")
+    created = info.get("created_time", "")
+    print(f"facebook: post _{number} created_time {created or 'unknown'}")
+    if not expect or not created.startswith(expect):
+        print(f"facebook: NOT deleted: created_time does not match {expect!r}")
+        return False
+    version = os.environ.get("META_GRAPH_VERSION", "v26.0")
+    resp = requests.delete(f"https://graph.facebook.com/{version}/{post_id}",
+                           params={"access_token": _cfg("META_PAGE_TOKEN")}, timeout=30)
+    body = resp.json() if resp.content else {}
+    if resp.ok and body.get("success"):
+        print(f"facebook: deleted post _{number}")
+        return True
+    print(f"facebook: FAILED to delete: {body.get('error', {}).get('message', resp.text[:300])}")
+    return False
 
 
 if __name__ == "__main__":
