@@ -55,13 +55,17 @@ def _delete_fb(number: str, expect: str) -> bool:
     import requests
 
     post_id = f"{_cfg('META_PAGE_ID')}_{number}"
-    info = _get(post_id, fields="created_time")
+    version = os.environ.get("META_GRAPH_VERSION", "v26.0")
+    r = requests.get(f"https://graph.facebook.com/{version}/{post_id}",
+                     params={"fields": "created_time", "access_token": _cfg("META_PAGE_TOKEN")}, timeout=30)
+    info = r.json() if r.content else {}
+    if "error" in info:
+        print(f"facebook: could not read post: {info['error'].get('message')}")
     created = info.get("created_time", "")
     print(f"facebook: post _{number} created_time {created or 'unknown'}")
     if not expect or not created.startswith(expect):
         print(f"facebook: NOT deleted: created_time does not match {expect!r}")
         return False
-    version = os.environ.get("META_GRAPH_VERSION", "v26.0")
     resp = requests.delete(f"https://graph.facebook.com/{version}/{post_id}",
                            params={"access_token": _cfg("META_PAGE_TOKEN")}, timeout=30)
     body = resp.json() if resp.content else {}
