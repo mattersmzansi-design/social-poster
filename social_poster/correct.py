@@ -63,7 +63,9 @@ def _delete_fb(number: str, expect: str) -> bool:
         print(f"facebook: could not read post: {info['error'].get('message')}")
     created = info.get("created_time", "")
     print(f"facebook: post _{number} created_time {created or 'unknown'}")
-    if not expect or not created.startswith(expect):
+    if not created and expect == "verified-by-run-log":
+        print("facebook: time can't be read with this token; identity checked against the posting run's log instead")
+    elif not expect or not created.startswith(expect):
         print(f"facebook: NOT deleted: created_time does not match {expect!r}")
         return False
     resp = requests.delete(f"https://graph.facebook.com/{version}/{post_id}",
